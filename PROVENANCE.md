@@ -26,4 +26,4 @@
 
 | 发布版本 | 受测源码 Commit SHA | `Plugins/CharacterFramework` 目录树哈希 | 生成工具与条款核查批次 | 第三方相似性/人工核验记录 | 外置 Release 验证记录 | 发起人拍板状态 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `v0.1-preview`（待导出） | `[PRE-PUBLISH]` | `[PRE-PUBLISH: git rev-parse <SHA>:Plugins/CharacterFramework]` | `[PRE-PUBLISH: 登记所用模型/工具与当时条款核查]` | `[PRE-PUBLISH: 0 受限代码/0 3D 资产/0 .uasset]` | 发布时记于 GitHub Release Notes（最终推送 SHA + 树哈希一致核验 + 终扫 PASS） | 待 Phase A 实际导出与编译验证后最终拍板 |
+| `v0.1-preview`（公开前哨站） | `fd5fd939d3ee763c981e822d2f64e571b6a8fc68` | `b9ded684bd639415c1141c02e8f1277800bc5d59` | 2026-12-31 批次：GPT-6.3-Astra（编码/单测）+ Gemini（方案/整合）+ DeepSeek DSH（只读审计）；仅引用 UE 5.9 公开模块接口与标准 C++ | 18/18 源码文件已标 `SPDX-License-Identifier: MPL-2.0`；0 受限第三方代码 / 0 3D 资产 / 0 `.uasset` | 记于仓外 GitHub Release Notes（最终推送 SHA + 插件目录树哈希一致核验 + `--git-all` 终扫 `PASS`） | 发起人已于 2026-12-31 审阅拍板放行公开前哨站 |

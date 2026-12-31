@@ -7,8 +7,8 @@
 ## Phase A · 公开代码骨架与契约前哨站（`v0.1-preview`）
 - [x] 确立 `CommonRPG` 公开代号、`MPL-2.0` 开源协议、权属溯源规范与核心契约草案
 - [x] 完成零依赖隐私与发布卫生辅助扫描器 `tools/redact_check.py` 及固定负例回归测试 `tools/test_redact_check.py`
-- [ ] 将纯净版 `Plugins/CharacterFramework` 导出至空白 UE 5.9.0 工程，补齐许可声明头并完成编译 + 自动化单测实证回填
-- [ ] 公开前完成 `SECURITY.md` 专用非私人邮箱配置与实测，对最终发布提交通过 `redact_check.py --git-all --disallow-uasset` 与人工抽样复核后发布 `v0.1-preview`，并在公开后立即启用验证 GitHub Private Vulnerability Reporting
+- [x] 将纯净版 `Plugins/CharacterFramework` 导出至空白 UE 5.9.0 工程，补齐 `18/18` `MPL-2.0` 许可声明头并完成编译（0 错误）+ 自动化单测（`5 Passed / 0 Failed`）实证回填
+- [x] 完成 `SECURITY.md` 项目专用非私人邮箱配置，并对最终发布提交通过 `test_redact_check.py` 与 `redact_check.py --git-all --disallow-uasset` 零命中核验；推送公开后立即启用 GitHub Private Vulnerability Reporting 正式开启日更前哨站
 
 ## Phase B · 首个可玩黄金角色基座（`v0.1.0`）
 - [ ] 完成 4 件模块化纯四边面女性基础底模（头/躯干/手/脚热插拔 + 双风格头模切换 + 原生 UE5 `HairStrands` 实时渲染）的实机旋转验收

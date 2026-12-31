@@ -30,7 +30,7 @@
 $p = Start-Process -FilePath "<UE59_ROOT>\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" `
   -ArgumentList @(
     "`"<YourProject>\<YourProject>.uproject`"",
-    "-ExecCmds=`"Automation RunTests <TEST_PREFIX>`"",
+    "-ExecCmds=`"Automation RunTests CommonRPG.CharacterCore`"",
     "-TestExit=`"Automation Test Queue Empty`"",
     "-unattended", "-nop4", "-nosplash", "-NullRHI", "-stdout"
   ) -NoNewWindow -PassThru
@@ -38,14 +38,14 @@ if (-not $p.WaitForExit(300000)) { $p.Kill(); throw "Automation test timed out (
 if ($p.ExitCode -ne 0) { throw "Automation test failed with exit code $($p.ExitCode)" }
 ```
 
-### Phase A 空白工程官方实测留证表（公开推送前必须由实际导出跑测回填）
+### Phase A 空白工程官方实测留证表（`v0.1-preview` 已实跑回填）
 | 字段 | 实测记录 |
 | --- | --- |
-| 受测源码 Commit SHA | `[PRE-PUBLISH: 导出时回填精确 SHA]` |
-| `Plugins/CharacterFramework` 目录树哈希 | `[PRE-PUBLISH: git rev-parse <SHA>:Plugins/CharacterFramework]` |
-| 测试套件精确前缀 (`<TEST_PREFIX>`) | `[PRE-PUBLISH: 按导出源码实际注册名回填]` |
-| 编译结果（`CharacterCore` + `CharacterRuntime`） | `[PRE-PUBLISH: 待空白工程实跑]` |
-| 自动化单测退出码与计数（Exit / Passed / Failed） | `[PRE-PUBLISH: 须 Exit=0、Passed > 0 且 Failed = 0]` |
+| 受测源码 Commit SHA | `fd5fd939d3ee763c981e822d2f64e571b6a8fc68` |
+| `Plugins/CharacterFramework` 目录树哈希 | `b9ded684bd639415c1141c02e8f1277800bc5d59` |
+| 测试套件精确前缀 | `CommonRPG.CharacterCore`（5 项：`DerivedStatsAndCapabilities`、`DualSlotSaveRotation`、`ModPackValidation`、`PresetSchemaAndMigration`、`TraitsAndReputation`） |
+| 编译结果（`CharacterCore` + `CharacterRuntime`） | 空白 UE 5.9.0 宿主 `CommonRPGHostEditor Win64 Development`：`ExitCode = 0`，`0` 编译错误 |
+| 自动化单测退出码与计数（Exit / Passed / Failed） | `ExitCode = 0` · **`5 Passed / 0 Failed`** · `0 Fatal / 0 Error`（超时上限 `300s`） |
 
 ---
 

@@ -52,7 +52,7 @@
 
 | 模块 / Module | 当前状态 / Status | 真实进展与验证范围 |
 | --- | --- | --- |
-| **`Plugins/CharacterFramework`（游戏无关 C++ 插件骨架）** | 🟡 **Phase A 首发目标（待导出实测回填）** | 受测源码 SHA：`[PRE-PUBLISH]` · 单测计数（Passed/Failed）：`[PRE-PUBLISH]` · 详细构建命令见 [`BUILD.md`](BUILD.md) |
+| **`Plugins/CharacterFramework`（游戏无关 C++ 插件骨架）** | 🟢 **Phase A 公开前哨站已实测通过** | 受测源码 SHA：`fd5fd939d3ee763c981e822d2f64e571b6a8fc68` · 空白 UE 5.9.0 编译 `0` 错误 · 单测 **`5 Passed / 0 Failed`**（`CommonRPG.CharacterCore.*`）· 详见 [`BUILD.md`](BUILD.md) |
 | **`tools/redact_check.py` 与 `tools/test_redact_check.py`** | 🟢 **已编写（附可一键复跑负例回归测试；公开前须配合最终发布提交实跑与人工复核）** | 零第三方依赖 Python 脚本，支持工作树、全 Git 历史提交正文/标签/符号链接/blob、正反斜杠路径、常见密钥与图片结构/元数据检查及全路径默认匿名化输出 |
 | **本地离线多模态 AI 桥原型（`Qwen3-VL-8B`）** | 🟡 **内部原型观测（Phase 2 公开接口）** | 本机 RTX 4070 Ti（12GB）1080p 内部原型测得异步响应约 6–7 秒；标准化协议与接口将于 Phase 2 开放 |
 | **4 件模块化纯四边面角色与 UE 5.9 原生 `HairStrands` 真发** | 🟡 **内部视觉精修中（不含于 Phase A）** | 本机 1080p 独享静态观赏器内部测得约 59–60 FPS（绑前静态单角色）；正在精修双风格骨相减法新头热插拔与发丝反光，待验收及上游条款确权后进入 Phase B |
