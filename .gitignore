@@ -1,0 +1,45 @@
+# Unreal Engine build & intermediate artifacts
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vs/
+.vscode/
+.idea/
+
+# Python / tooling caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local logs, temp dumps, and private credentials (NEVER commit)
+*.log
+*.log.*
+*.dmp
+*.env
+.env.*
+prod.env
+.netrc
+*.pem
+*.key
+*.pfx
+*.p12
+auth.json
+.credentials.yaml
+*.secret
+*.token
+.secrets/
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store

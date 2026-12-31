@@ -1,0 +1,21 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "0.1",
+    "FriendlyName": "Character Framework",
+    "Description": "Data-driven modular characters and versioned presets.",
+    "Category": "Gameplay",
+    "CanContainContent": true,
+    "Modules": [
+        {
+            "Name": "CharacterCore",
+            "Type": "Runtime",
+            "LoadingPhase": "PreDefault"
+        },
+        {
+            "Name": "CharacterRuntime",
+            "Type": "Runtime",
+            "LoadingPhase": "PreDefault"
+        }
+    ]
+}
